@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Team and bulk orders · Activewear33</title>
+<meta name="description" content="Custom team kits for colleges, clubs and academies, and bulk t-shirts and jackets for companies and events. Names and numbers included. Get a quote on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=8">
+</head>
+<body>
+<div class="note"><span id="saleNote"></span><span id="navFree">Free delivery above ₹999</span> · Design preview with sample prices and photos</div>
+
+<header class="nav pad" id="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html">Activewear33</a>
+    <nav id="mainNav" aria-label="Main">
+      <div class="mi has" id="saleMi"><a class="top sale" id="saleTop" href="sale.html">Sale</a><div class="mega" id="megaSale"></div></div>
+      <div class="mi has"><a class="top" href="shop.html">Shop</a><div class="mega" id="megaShop"></div></div>
+      <div class="mi has"><a class="top" href="team.html" aria-current="page">Team orders</a><div class="mega" id="megaTeam"></div></div>
+      <div class="mi"><a class="top" href="index.html#help">Sizes and delivery</a></div>
+      <div class="mi"><a class="top" href="index.html#visit">Visit</a></div>
+    </nav>
+    <div class="icons">
+      <button class="ico find" id="searchBtn" aria-label="Search products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg></button>
+      <button class="ico" id="savedBtn" aria-label="Saved items"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20Z"/></svg><i id="savedCount" hidden>0</i></button>
+      <button class="ico" id="bagBtn" aria-label="Open your bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><i id="bagCount" hidden>0</i></button>
+      <button class="ico menu" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="mainNav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="navdim" aria-hidden="true"></div>
+
+<main>
+<div class="pad"><div class="wrap"><a class="crumb" href="index.html">← Back to the shop</a></div></div>
+
+<section class="pad tpage">
+  <div class="wrap team">
+    <div class="pic">
+      <div class="txt">
+        <h1 style="font-size:clamp(36px,4.6vw,58px)">Team and bulk orders.</h1>
+        <p>College, club, academy or company. Send your design or start from one of ours, and every player gets their own name and number.</p>
+        <ol class="steps">
+          <li><span>1</span>Fill in this form, it goes to us on WhatsApp</li>
+          <li><span>2</span>We send you the design and final price</li>
+          <li><span>3</span><em id="prodTime" style="font-style:normal">Kits ready in 7 to 10 days</em></li>
+        </ol>
+      </div>
+      <div class="kits" id="kits"></div>
+    </div>
+
+    <form class="form" id="teamForm" novalidate>
+      <h2 style="font-size:28px">Get a quote</h2>
+      <div class="type" role="radiogroup" aria-label="Order type">
+        <label><input type="radio" name="otype" value="team" checked>Team kit<small>Jersey + shorts with names</small></label>
+        <label><input type="radio" name="otype" value="bulk">Bulk order<small>Company, event or school</small></label>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="tName" id="tNameLbl">Team or college</label><input id="tName" required placeholder="Kovai Strikers FC" autocomplete="organization"><div class="err"></div></div>
+        <div class="field"><label for="tWhat">What do you need</label><select id="tWhat"></select></div>
+        <div class="field"><label for="tQty" id="tQtyLbl">How many players</label><input id="tQty" type="number" inputmode="numeric" min="10" value="15"><div class="err"></div></div>
+        <div class="field"><label for="tDate">Needed by</label><input id="tDate" type="date"></div>
+        <div class="field"><label for="tContact">Your name</label><input id="tContact" required placeholder="Arun" autocomplete="name"><div class="err"></div></div>
+        <div class="field"><label for="tPhone">Phone</label><input id="tPhone" type="tel" inputmode="numeric" placeholder="98765 12345" autocomplete="tel"><div class="err"></div></div>
+      </div>
+      <div class="field"><label for="tNotes">Design idea (colours, logo, sponsor)</label><textarea id="tNotes" placeholder="Black and gold, college logo on the chest, names on the back"></textarea></div>
+      <div class="est"><div><small id="estLbl">Estimate for jersey + shorts sets</small><b id="estimate">₹8,250 – ₹11,250</b></div><small id="estNote">15 sets · names and numbers included</small></div>
+      <button class="btn go wide" type="submit">Send quote request on WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="sec pad" id="know">
+  <div class="wrap">
+    <div class="head"><div><h2>Good to know</h2><p>Final price depends on the design and fabric. We confirm it before anything is printed.</p></div></div>
+    <div class="know">
+      <div class="card"><b id="kMin">10</b><h3>Minimum order</h3><p>Sets per team. Smaller groups can order single jerseys from the shop.</p></div>
+      <div class="card"><b id="kPrice">₹550+</b><h3>Per set</h3><p>Jersey and shorts with sublimation print, from <span id="kRange">₹550 to ₹750</span>.</p></div>
+      <div class="card"><b>Free</b><h3>Names and numbers</h3><p>Every player's name and number printed, at no extra cost.</p></div>
+      <div class="card"><b id="kDays">7–10</b><h3>Days to make</h3><p>Counted from when you approve the design.</p></div>
+    </div>
+    <p class="dim" style="margin-top:22px">Only need a few jerseys? <a href="shop.html#c-jerseys" style="color:var(--blue);font-weight:600">Shop single jerseys with your name</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer class="pad">
+  <div class="wrap foot">
+    <span><b style="color:var(--ink)">Activewear33</b> · Premium sportswear and custom teamwear</span>
+    <span>@activewear.33 on Instagram · <span class="credit">Sample photos from Unsplash</span></span>
+  </div>
+</footer>
+
+<dialog id="msg" aria-label="WhatsApp message preview"><div class="msgbox"><h3>Your WhatsApp message</h3><p class="dim" style="font-size:14px">In this preview nothing is sent. On the live site, this opens WhatsApp to the shop with the message filled in.</p><pre id="msgText"></pre><button class="btn go" id="msgClose">Got it</button></div></dialog>
+
+<div class="scrim" id="scrim"></div>
+<aside class="bag" id="bag" aria-label="Your bag">
+  <header><h2>Your bag</h2><button class="x" id="bagClose" aria-label="Close bag">×</button></header>
+  <div class="bagbody" id="bagBody"></div>
+  <footer id="bagFoot"></footer>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="catalog.js?v=6"></script>
+<script src="art.js?v=6"></script>
+<script src="app.js?v=6"></script>
+</body>
+</html>

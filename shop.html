@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Shop · Activewear33</title>
+<meta name="description" content="Club, country, F1 and basketball jerseys, football boots, training wear and accessories. Prices on every piece, name and number printing, order on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=8">
+</head>
+<body>
+<div class="note"><span id="saleNote"></span><span id="navFree">Free delivery above ₹999</span> · Design preview with sample prices and photos</div>
+
+<header class="nav pad" id="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html">Activewear33</a>
+    <nav id="mainNav" aria-label="Main">
+      <div class="mi has" id="saleMi"><a class="top sale" id="saleTop" href="sale.html">Sale</a><div class="mega" id="megaSale"></div></div>
+      <div class="mi has"><a class="top" href="shop.html" aria-current="page">Shop</a><div class="mega" id="megaShop"></div></div>
+      <div class="mi has"><a class="top" href="team.html">Team orders</a><div class="mega" id="megaTeam"></div></div>
+      <div class="mi"><a class="top" href="index.html#help">Sizes and delivery</a></div>
+      <div class="mi"><a class="top" href="index.html#visit">Visit</a></div>
+    </nav>
+    <div class="icons">
+      <button class="ico find" id="searchBtn" aria-label="Search products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg></button>
+      <button class="ico" id="savedBtn" aria-label="Saved items"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20Z"/></svg><i id="savedCount" hidden>0</i></button>
+      <button class="ico" id="bagBtn" aria-label="Open your bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><i id="bagCount" hidden>0</i></button>
+      <button class="ico menu" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="mainNav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="navdim" aria-hidden="true"></div>
+
+<main>
+<div class="pad"><div class="wrap shophead">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="#c-all">Shop</a><span aria-hidden="true">/</span><span id="vCrumb" aria-current="page">Everything</span></nav>
+  <div class="titlebar">
+    <h1><span id="vTitle">Everything</span> <span class="count" id="vCount"></span></h1>
+    <div class="tools">
+      <label class="sr" for="q">Search products</label>
+      <input class="search" id="q" type="search" placeholder="Search Messi, Ferrari, boots…" autocomplete="off">
+      <label class="sortby">Sort by
+        <select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select>
+      </label>
+    </div>
+  </div>
+  <p class="vnote" id="vNote" hidden></p>
+</div></div>
+
+<section class="pad shopsec">
+  <div class="wrap shopbody">
+    <aside class="side" id="side" aria-label="Categories"></aside>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+</main>
+
+<footer class="pad">
+  <div class="wrap foot">
+    <span><b style="color:var(--ink)">Activewear33</b> · Premium sportswear and custom teamwear</span>
+    <span>@activewear.33 on Instagram · <span class="credit">Sample photos from Unsplash</span></span>
+  </div>
+</footer>
+
+<dialog id="sheet" aria-label="Product"><div id="sheetIn"></div></dialog>
+<dialog id="msg" aria-label="WhatsApp message preview"><div class="msgbox"><h3>Your WhatsApp message</h3><p class="dim" style="font-size:14px">In this preview nothing is sent. On the live site, this opens WhatsApp to the shop with the message filled in.</p><pre id="msgText"></pre><button class="btn go" id="msgClose">Got it</button></div></dialog>
+
+<div class="scrim" id="scrim"></div>
+<aside class="bag" id="bag" aria-label="Your bag">
+  <header><h2>Your bag</h2><button class="x" id="bagClose" aria-label="Close bag">×</button></header>
+  <div class="bagbody" id="bagBody"></div>
+  <footer id="bagFoot"></footer>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="catalog.js?v=6"></script>
+<script src="art.js?v=6"></script>
+<script src="app.js?v=6"></script>
+</body>
+</html>
